@@ -1,4 +1,4 @@
-# Generative AI Prompt (Category 3)
+# AI Prompt (Category 3)
 
 # Concepts 
 - Explain the difference between genus and species resolution in bacterial sequence analysis in simple terms.
