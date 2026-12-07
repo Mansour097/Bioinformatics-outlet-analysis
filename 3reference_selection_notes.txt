@@ -1,0 +1,23 @@
+Group 1 
+Ref 1 | Accession: WP_349740336.1  | Species: DNA-directed RNA polymerase subunit beta [Staphylococcus aureus]  | %ID: 99.83%  | Cover: 100% | E-val: 0.0  | Reason: shows the highest identity percent 99.83%, coverage 100% E-value 0.0 and length 1183 
+Ref 2 | Accession: WP_041613831.1 | Species: DNA-directed RNA polymerase subunit beta [Staphylococcus pasteuri]  | %ID: 96.96% | Cover: 100% | E-val: 0.0 | Reason: shows the same genus with coverage 100% and length 1183 and lower identity to add identity diversity  
+Ref 3 | Accession:  WP_129065494.1 | Species: DNA-directed RNA polymerase subunit beta [Macrococcus sp. DPC7161]  | %ID: 88.27% | Cover: 100% | E-val: 0.0 | Reason: displays a related genus with coverage 100% and length 1184 to expand taxonomic diversity  
+Ref 4 | Accession:  WP_340403060.1  | Species: DNA-directed RNA polymerase subunit beta [Bacillus smithii] | %ID: 81.18%       | Cover: 99% | E-val: 0.0 | Reason: shows a different genus with coverage 99% to add broader taxonomic breadth    
+
+Group 2 
+Ref 1 | Accession: WP_444578047.1  | Species: MULTISPECIES: DNA-directed RNA polymerase subunit beta [unclassified Brachybacterium]  | %ID: 95.52% | Cover: 100% | E-val: 0.0 | Reason: represents the highest identity percent 95.52%, coverage 100%, E-value 0.0 and length 1162
+Ref 2 | Accession:  WP_264451190.1 | Species: MULTISPECIES: DNA-directed RNA polymerase subunit beta [Brachybacterium] | %ID: 92.77%  | Cover: 100% | E-val: 0.0 | Reason: shows the same genus with coverage 100%, length 1162 and lower identity to allow identity diversity 
+Ref 3 | Accession:  WP_058235310.1  | Species: DNA-directed RNA polymerase subunit beta [Devriesea agamarum] | %ID: 87.95% | Cover: 100% | E-val: 0.0 | Reason: represents a related genus with coverage 100% and length 1159 to expand taxonomic diversity 
+Ref 4 | Accession: WP_156252105.1 | Species: DNA-directed RNA polymerase subunit beta [Pseudactinotalea terrae]  | %ID: 77.89% | Cover: 100% | E-val: 0.0 | Reason: shows a distinct group with coverage 100% and length 1164 to add taxonomic breadth  
+
+Group 3 
+Ref 1 | Accession: WP_280948793.1  | Species: DNA-directed RNA polymerase subunit beta [Lactiplantibacillus plantarum] | %ID: 99.67% | Cover: 100% | E-val: 0.0 | Reason: represents the highest identity percent 99.67%, coverage 100% and length 1204
+Ref 2 | Accession:  WP_318766831.1 | Species: DNA-directed RNA polymerase subunit beta [Lactiplantibacillus carotarum] | %ID: 96.93% | Cover: 100% | E-val: 0.0 | Reason: shows the same genus with coverage 100% and length 1204 and lower identity to add identity diversity 
+Ref 3 | Accession:  WP_057778666.1 | Species: DNA-directed RNA polymerase subunit beta [Paucilactobacillus vaccinostercus] | %ID: 87.39% | Cover: 99%  | E-val: 0.0 | Reason: displays a related group with coverage 99% and length 1198 to expand taxonomic diversity 
+Ref 4 | Accession:  WP_427911006.1  | Species: DNA-directed RNA polymerase subunit beta [Pediococcus parvulus] | %ID: 88.59% | Cover: 98% | E-val: 0.0 | Reason: shows a different genus with coverage 98% and length 1206 to add broader taxonomic breadth 
+
+Outgroup
+>CAK1353407.1 DNA-directed RNA polymerase subunit beta [Escherichia coli]
+
+Accession: CAK1353407.1 | Species: DNA-directed RNA polymerase subunit beta [Escherichia coli] | Length: 1342 |
+Reason: shows the same protein features from a distant organism outside the three groups with length 1342 to root the entire dataset
