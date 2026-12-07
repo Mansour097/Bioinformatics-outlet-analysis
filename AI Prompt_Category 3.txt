@@ -12,6 +12,6 @@
 # Coding functions & bioinformatics tools
 - Explain Biopython warning means when translate nucleotide sequences into amino acids.
 - Explain the difference between genetic code 11 and 1. 
-- Clarify convert sequences into DNAbin.
-- clarify using random speed 42 and nstart 25.
+- Clarify convert sequences into DNAbin for JC69.
+- clarify using random seed 42 and nstart 25.
 
