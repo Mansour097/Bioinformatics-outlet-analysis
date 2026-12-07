@@ -2,9 +2,18 @@
 
 
 # Biopython tools for reading/writing FASTA and building protein records
-from Bio import SeqIO
-from Bio.Seq import Seq
-from Bio.SeqRecord import SeqRecord
+from importlib import import_module
+
+try:
+    SeqIO = import_module("Bio.SeqIO")
+    Seq = import_module("Bio.Seq").Seq
+    SeqRecord = import_module("Bio.SeqRecord").SeqRecord
+except ModuleNotFoundError as exc:
+    if exc.name == "Bio":
+        raise RuntimeError(
+            "Biopython is required. Install it with: python -m pip install biopython"
+        ) from exc
+    raise
 
 # Set up data from files  
 INPUT_FASTA = "representatives_k3.fasta"

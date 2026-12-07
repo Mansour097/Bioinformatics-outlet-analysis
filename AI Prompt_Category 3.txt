@@ -1,0 +1,17 @@
+# Generative AI Prompt (Category 3)
+
+# Concepts 
+- Explain the difference between genus and species resolution in bacterial sequence analysis in simple terms.
+- Explain the natural occurrence of selected bacteria in food outlet 
+- Explain how PCoA and K-means clustering with silhouette evaluation are interpreted for sequence grouping.
+
+# Grammar and clarity review of drafts
+- Is the meaning of this draft sentence accurate, and how can I fix the grammar while keeping it simple: The longest continuous ORF was use to avoid partial sequences that may lack a start site prior  BLASTP matching and phylogenetic tree construction?
+- Review my draft sentence on species-level resolution and point out grammar or word-choice issues.
+
+# Coding functions & bioinformatics tools
+- Explain Biopython warning means when translate nucleotide sequences into amino acids.
+- Explain the difference between genetic code 11 and 1. 
+- Clarify convert sequences into DNAbin.
+- clarify using random speed 42 and nstart 25.
+
